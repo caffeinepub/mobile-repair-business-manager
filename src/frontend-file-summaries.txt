@@ -1,0 +1,9 @@
+{
+  "frontend/src/App.tsx": "Main application component with tab-based navigation between Dashboard, Repairs, Requests, and Business Info pages, featuring a colorful header with branding and footer with attribution.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including repair jobs, business info, and customer repair requests with capacity management, featuring automatic cache invalidation.",
+  "frontend/src/pages/Dashboard.tsx": "Dashboard page displaying key statistics, active customer repair requests with details, and recent repair jobs in a colorful card-based layout with hero section.",
+  "frontend/src/pages/Repairs.tsx": "Comprehensive repair management page with add/edit/delete functionality, status updates, and a card-based layout displaying all repair jobs with detailed information and actions.",
+  "frontend/src/pages/Requests.tsx": "Customer requests management page with full CRUD operations, status updates via dropdown, delete confirmation dialogs, and detailed request cards showing all information.",
+  "frontend/src/pages/BusinessInfo.tsx": "Business information management page with tabs for editing business details/services and a capacity-limited customer request form that automatically disables when 2 active repairs exist.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring vibrant purple/blue primary colors, pink/magenta accents, and comprehensive design tokens for both light and dark modes suitable for a young entrepreneur's brand."
+}
